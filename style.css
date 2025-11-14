@@ -1,0 +1,14 @@
+body {
+    background-color: url();
+    background-repeat: repeat;
+    background-size: 1500px;
+    width: auto;
+    height: auto;
+}
+
+h1 {
+    text-align: center;
+}
+h1 span {
+    background-color: blueviolet;
+}
